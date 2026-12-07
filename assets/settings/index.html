@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>BackHold 手势设置</title>
+  <link rel="stylesheet" href="settings.css">
+  <script src="settings.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="bar">
+      <button type="button" class="back" id="back" aria-label="返回"><span aria-hidden="true"></span></button>
+      <span class="brand" lang="en">BackHold</span>
+      <button type="button" class="reset" id="reset" disabled>恢复 1.5 默认值</button>
+    </header>
+    <h1>手势设置</h1>
+    <section class="card" aria-label="常用参数">
+      <div id="common"></div>
+      <label class="haptic" for="haptic">
+        <span><strong>达标震动</strong><small>显示目标图标时短震，跟随系统触感。</small></span>
+        <input type="checkbox" role="switch" id="haptic" disabled>
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+    </section>
+    <details class="card more" id="more">
+      <summary><span><strong>高级设置</strong><small>触发区域、纵向容差与回切灵敏度</small></span><i aria-hidden="true"></i></summary>
+      <div id="advanced"></div>
+    </details>
+    <footer>
+      <p id="status" role="status" aria-live="polite">正在读取设置…</p>
+      <button type="button" class="apply" id="apply" disabled>保存并应用</button>
+    </footer>
+  </main>
+</body>
+</html>

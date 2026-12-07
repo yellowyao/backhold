@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.superyao.backhold"
+    android:versionCode="8"
+    android:versionName="1.7">
+
+    <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="36" />
+
+    <application
+        android:name=".SettingsStore"
+        android:description="@string/module_description"
+        android:label="BackHold"
+        android:allowBackup="false"
+        android:hasCode="true">
+
+        <activity android:name=".SettingsActivity" android:label="BackHold" android:exported="true" android:excludeFromRecents="true"
+            android:theme="@style/SettingsTheme" android:configChanges="orientation|screenSize|keyboardHidden|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.INFO" />
+            </intent-filter>
+        </activity>
+        <provider android:name="io.github.libxposed.service.XposedProvider"
+            android:authorities="com.superyao.backhold.XposedService" android:exported="true" />
+    </application>
+</manifest>
