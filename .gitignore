@@ -1,4 +1,5 @@
 /build/
+/backhold.apk
 *.keystore
 *.jks
 *.idsig

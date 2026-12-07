@@ -2,6 +2,8 @@
 
 在一加 12 的 ColorOS 17（Android 17）上，用侧滑停顿切回上一个应用。当前版本为 1.7（8），包名为 `com.superyao.backhold`，需要支持 **libxposed API 102** 的框架，作用域为「系统界面」`com.android.systemui`。已验证 LSPosed 2.2.1（7912）。
 
+[下载 BackHold 1.7 签名 APK](https://github.com/yellowyao/backhold/releases/download/v1.7/backhold.apk)
+
 ## 怎么用
 
 从屏幕左侧下部往右滑，滑到距边缘约 100dp 以外，停住半秒。侧边气泡中的返回箭头会换成上一个应用的图标。可以滑过屏幕中线再停，也可以看见图标后继续往右滑，松手时切到图标对应的应用。开启系统触感时还会收到一次短震。
